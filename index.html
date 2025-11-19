@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Master - Café Artesanal de Pitalito, Huila</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-coffee"></i>
+                <span>Café Master</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#familia" class="nav-link">Nuestra Familia</a></li>
+                <li><a href="#productos" class="nav-link">Productos</a></li>
+                <li><a href="#galeria" class="nav-link">Galería</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                <li><a href="carrito/index.html" class="nav-link carrito-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="carrito-contador-nav">0</span>
+                </a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="hero-background">
+            <div class="hero-image-container">
+                <img src="fotos/Mata de cafe.jpg" alt="Mata de café" class="hero-image active" id="hero-image-1">
+                <img src="fotos/Mata de cafe2.jpg" alt="Mata de café" class="hero-image" id="hero-image-2">
+                <img src="fotos/Mata de cafe3.jpg" alt="Mata de café" class="hero-image" id="hero-image-3">
+                <img src="fotos/Mata de cafe4.jpg" alt="Mata de café" class="hero-image" id="hero-image-4">
+                <img src="fotos/Mata de cafe5.jpg" alt="Mata de café" class="hero-image" id="hero-image-5">
+                <img src="fotos/Mata de cafe6.jpg" alt="Mata de café" class="hero-image" id="hero-image-6">
+                <img src="fotos/Mata de cafe7jpg.jpg" alt="Mata de café" class="hero-image" id="hero-image-7">
+            </div>
+            <!-- Indicador de progreso -->
+            <div class="hero-indicators">
+                <div class="indicator active" data-index="0"></div>
+                <div class="indicator" data-index="1"></div>
+                <div class="indicator" data-index="2"></div>
+                <div class="indicator" data-index="3"></div>
+                <div class="indicator" data-index="4"></div>
+                <div class="indicator" data-index="5"></div>
+                <div class="indicator" data-index="6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Texto del hero fuera de las imágenes -->
+    <section class="hero-content-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Descubre el Sabor Auténtico de las Montañas</h1>
+                <p class="hero-subtitle">Café artesanal cultivado en las montañas verdes de Pitalito, Huila. Cada taza es una experiencia de pureza y tradición familiar.</p>
+                <div class="hero-buttons">
+                    <a href="#productos" class="btn btn-primary">Ver Productos</a>
+                    <a href="#familia" class="btn btn-secondary">Conoce Nuestra Familia</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- Nueva sección: Nuestra Familia -->
+        <section id="familia" class="seccion-familia">
+            <div class="container">
+                <h2 class="titulo-seccion">Nuestra Familia Cafetera</h2>
+                <p class="subtitulo-seccion">Generaciones dedicadas al arte del café</p>
+                <div class="familia-grid">
+                    <div class="foto-familia">
+                        <div class="imagen-container">
+                            <img src="fotos/Mata de cafe.jpg" alt="Familia cafetera trabajando" class="imagen-familia">
+                            <div class="overlay-familia">
+                                <h3>La Familia</h3>
+                                <p>Trabajando juntos en las montañas</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="foto-familia">
+                        <div class="imagen-container">
+                            <img src="fotos/Mata de cafe2.jpg" alt="Cosecha familiar" class="imagen-familia">
+                            <div class="overlay-familia">
+                                <h3>Cosecha Familiar</h3>
+                                <p>Momentos especiales en el campo</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="foto-familia">
+                        <div class="imagen-container">
+                            <img src="fotos/Mata de cafe3.jpg" alt="Tradición familiar" class="imagen-familia">
+                            <div class="overlay-familia">
+                                <h3>Tradición</h3>
+                                <p>Pasando el conocimiento de generación en generación</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nueva sección: Producto 100% Natural -->
+        <section class="seccion-producto-natural">
+            <div class="container">
+                <div class="imagen-producto-natural">
+                    <img src="./fotos/recopilar pproducto natural.jpeg" alt="Producto 100% Natural" class="imagen-natural">
+                    <div class="overlay-natural">
+                        <h3>Producto 100% Natural</h3>
+                        <p>Desde la recolección hasta el empaquetado, mantenemos la pureza natural de nuestro café</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nueva sección: Galería de Café -->
+        <section id="galeria" class="seccion-galeria">
+            <div class="container">
+                <h2 class="titulo-seccion">Galería del Café</h2>
+                <p class="subtitulo-seccion">Descubre la belleza de nuestro proceso artesanal</p>
+                <div class="galeria-grid">
+                    <div class="galeria-item">
+                        <img src="fotos/Mata de cafe4.jpg" alt="Mata de café en flor" class="imagen-galeria">
+                        <div class="overlay-galeria">
+                            <h3>Mata en Flor</h3>
+                            <p>La belleza natural del café</p>
+                        </div>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="fotos/Mata de cafe5.jpg" alt="Granos de café" class="imagen-galeria">
+                        <div class="overlay-galeria">
+                            <h3>Granos Selectos</h3>
+                            <p>Calidad premium en cada grano</p>
+                        </div>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="fotos/Mata de cafe6.jpg" alt="Proceso de secado" class="imagen-galeria">
+                        <div class="overlay-galeria">
+                            <h3>Secado Natural</h3>
+                            <p>El sol de las montañas</p>
+                        </div>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="fotos/Mata de cafe7jpg.jpg" alt="Cosecha manual" class="imagen-galeria">
+                        <div class="overlay-galeria">
+                            <h3>Cosecha Manual</h3>
+                            <p>Arte y dedicación</p>
+                        </div>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="fotos/recopilar pproducto natural.jpeg" alt="Tostado artesanal" class="imagen-galeria">
+                        <div class="overlay-galeria">
+                            <h3>Tostado Artesanal</h3>
+                            <p>El toque final perfecto</p>
+                        </div>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="fotos/Producto.jpg" alt="Producto final" class="imagen-galeria">
+                        <div class="overlay-galeria">
+                            <h3>Producto Final</h3>
+                            <p>Listo para tu taza</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nueva sección: Recogiendo el Café -->
+        <section class="seccion-cosecha">
+            <div class="container">
+                <div class="imagen-cosecha">
+                    <img src="fotos/Recogiendo el cafe.jpeg" alt="Recogiendo el café" class="imagen-cosecha-cafe">
+                    <div class="overlay-cosecha">
+                        <h3>La Cosecha Manual</h3>
+                        <p>Cada grano es seleccionado con cuidado por manos expertas que conocen el arte del café</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de productos destacados -->
+        <section class="seccion-productos-destacados">
+            <div class="container">
+                <h2 class="titulo-seccion">Nuestros Cafés Destacados</h2>
+                <p class="subtitulo-seccion">Los mejores sabores de las montañas de Pitalito</p>
+                <div class="productos-destacados-grid">
+                    <div class="producto-destacado">
+                        <div class="imagen-producto-destacado">
+                            <img src="fotos/Producto.jpg" alt="Café Premium Arábica">
+                            <div class="badge-premium">Premium</div>
+                        </div>
+                        <div class="contenido-producto-destacado">
+                            <h3>Café Premium Arábica</h3>
+                            <p class="descripcion-producto">Café suave con notas florales y cítricas, perfecto para comenzar el día con energía y sabor.</p>
+                            <div class="caracteristicas-producto">
+                                <span class="caracteristica"><i class="fas fa-star"></i> 100% Arábica</span>
+                                <span class="caracteristica"><i class="fas fa-leaf"></i> Orgánico</span>
+                                <span class="caracteristica"><i class="fas fa-mountain"></i> Altura 1800m</span>
+                            </div>
+                            <div class="precio-destacado">$25.000</div>
+                            <button class="btn btn-primary agregar-carrito" data-producto="Café Premium Arábica" data-precio="25000">
+                                <i class="fas fa-shopping-cart"></i> Agregar al Carrito
+                            </button>
+                        </div>
+                    </div>
+                    <div class="producto-destacado">
+                        <div class="imagen-producto-destacado">
+                            <img src="fotos/Producto.jpg" alt="Café Especial Bourbon">
+                            <div class="badge-especial">Especial</div>
+                        </div>
+                        <div class="contenido-producto-destacado">
+                            <h3>Café Especial Bourbon</h3>
+                            <p class="descripcion-producto">Dulzura natural con cuerpo equilibrado, ideal para cualquier momento del día.</p>
+                            <div class="caracteristicas-producto">
+                                <span class="caracteristica"><i class="fas fa-star"></i> Variedad Bourbon</span>
+                                <span class="caracteristica"><i class="fas fa-leaf"></i> Orgánico</span>
+                                <span class="caracteristica"><i class="fas fa-mountain"></i> Altura 1700m</span>
+                            </div>
+                            <div class="precio-destacado">$28.000</div>
+                            <button class="btn btn-primary agregar-carrito" data-producto="Café Especial Bourbon" data-precio="28000">
+                                <i class="fas fa-shopping-cart"></i> Agregar al Carrito
+                            </button>
+                        </div>
+                    </div>
+                    <div class="producto-destacado">
+                        <div class="imagen-producto-destacado">
+                            <img src="fotos/Producto.jpg" alt="Café Gourmet Caturra">
+                            <div class="badge-gourmet">Gourmet</div>
+                        </div>
+                        <div class="contenido-producto-destacado">
+                            <h3>Café Gourmet Caturra</h3>
+                            <p class="descripcion-producto">Notas de chocolate y nueces, con aroma intenso y sabor profundo que despierta los sentidos.</p>
+                            <div class="caracteristicas-producto">
+                                <span class="caracteristica"><i class="fas fa-star"></i> Variedad Caturra</span>
+                                <span class="caracteristica"><i class="fas fa-leaf"></i> Orgánico</span>
+                                <span class="caracteristica"><i class="fas fa-mountain"></i> Altura 1900m</span>
+                            </div>
+                            <div class="precio-destacado">$32.000</div>
+                            <button class="btn btn-primary agregar-carrito" data-producto="Café Gourmet Caturra" data-precio="32000">
+                                <i class="fas fa-shopping-cart"></i> Agregar al Carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de proceso mejorada -->
+        <section class="seccion-proceso-cafe">
+            <div class="container">
+                <h2 class="titulo-seccion">Nuestro Proceso Artesanal</h2>
+                <p class="subtitulo-seccion">Desde la semilla hasta tu taza, cada paso es cuidado con dedicación familiar</p>
+                <div class="proceso-grid">
+                    <div class="paso-proceso">
+                        <div class="icono-paso">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <h3>Cultivo Familiar</h3>
+                        <p>Cultivamos en las montañas verdes de Pitalito, donde el clima y la altitud crean las condiciones perfectas para el café de calidad.</p>
+                    </div>
+                    <div class="paso-proceso">
+                        <div class="icono-paso">
+                            <i class="fas fa-hand-paper"></i>
+                        </div>
+                        <h3>Cosecha Manual</h3>
+                        <p>Recogemos solo los granos maduros a mano, garantizando la mejor calidad en cada cosecha familiar.</p>
+                    </div>
+                    <div class="paso-proceso">
+                        <div class="icono-paso">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <h3>Secado Natural</h3>
+                        <p>Secamos al sol de las montañas, preservando los sabores naturales y aromas auténticos del campo.</p>
+                    </div>
+                    <div class="paso-proceso">
+                        <div class="icono-paso">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>Procesamiento</h3>
+                        <p>Procesamos con métodos tradicionales que respetan la naturaleza del grano y nuestra tradición familiar.</p>
+                    </div>
+                    <div class="paso-proceso">
+                        <div class="icono-paso">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h3>Tostado Artesanal</h3>
+                        <p>Tostamos en pequeños lotes para controlar perfectamente el perfil de sabor único de cada variedad.</p>
+                    </div>
+                    <div class="paso-proceso">
+                        <div class="icono-paso">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        <h3>Empaquetado</h3>
+                        <p>Empacamos con cuidado para preservar la frescura y calidad hasta tu taza, manteniendo la tradición familiar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de productos completa -->
+        <section id="productos" class="seccion-productos">
+            <div class="container">
+                <h2 class="titulo-seccion">Nuestra Colección Completa</h2>
+                <p class="subtitulo-seccion">Descubre todos nuestros cafés artesanales</p>
+                <div class="productos-grid">
+                    <div class="tarjeta-producto">
+                        <div class="imagen-producto">
+                            <img src="fotos/Producto.jpg" alt="Café Premium Arábica">
+                            <div class="badge-producto">Premium</div>
+                        </div>
+                        <div class="contenido-producto">
+                            <h3>Café Premium Arábica</h3>
+                            <p>Café suave con notas florales y cítricas, perfecto para comenzar el día.</p>
+                            <div class="precio">$25.000</div>
+                            <button class="btn btn-primary agregar-carrito" data-producto="Café Premium Arábica" data-precio="25000">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    <div class="tarjeta-producto">
+                        <div class="imagen-producto">
+                            <img src="fotos/Producto.jpg" alt="Café Especial Bourbon">
+                            <div class="badge-producto">Especial</div>
+                        </div>
+                        <div class="contenido-producto">
+                            <h3>Café Especial Bourbon</h3>
+                            <p>Dulzura natural con cuerpo equilibrado, ideal para cualquier momento.</p>
+                            <div class="precio">$28.000</div>
+                            <button class="btn btn-primary agregar-carrito" data-producto="Café Especial Bourbon" data-precio="28000">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    <div class="tarjeta-producto">
+                        <div class="imagen-producto">
+                            <img src="fotos/Producto.jpg" alt="Café Gourmet Caturra">
+                            <div class="badge-producto">Gourmet</div>
+                        </div>
+                        <div class="contenido-producto">
+                            <h3>Café Gourmet Caturra</h3>
+                            <p>Notas de chocolate y nueces, con aroma intenso y sabor profundo.</p>
+                            <div class="precio">$32.000</div>
+                            <button class="btn btn-primary agregar-carrito" data-producto="Café Gourmet Caturra" data-precio="32000">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    <div class="tarjeta-producto">
+                        <div class="imagen-producto">
+                            <img src="fotos/Producto.jpg" alt="Café Clásico Typica">
+                            <div class="badge-producto">Clásico</div>
+                        </div>
+                        <div class="contenido-producto">
+                            <h3>Café Clásico Typica</h3>
+                            <p>El sabor tradicional de las montañas, con notas de caramelo suave.</p>
+                            <div class="precio">$26.000</div>
+                            <button class="btn btn-primary agregar-carrito" data-producto="Café Clásico Typica" data-precio="26000">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    <div class="tarjeta-producto">
+                        <div class="imagen-producto">
+                            <img src="fotos/Producto.jpg" alt="Café Reserva Especial">
+                            <div class="badge-producto">Reserva</div>
+                        </div>
+                        <div class="contenido-producto">
+                            <h3>Café Reserva Especial</h3>
+                            <p>Nuestra selección más exclusiva, con sabores complejos y aromas únicos.</p>
+                            <div class="precio">$45.000</div>
+                            <button class="btn btn-primary agregar-carrito" data-producto="Café Reserva Especial" data-precio="45000">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    <div class="tarjeta-producto">
+                        <div class="imagen-producto">
+                            <img src="fotos/Producto.jpg" alt="Café Orgánico Familiar">
+                            <div class="badge-producto">Familiar</div>
+                        </div>
+                        <div class="contenido-producto">
+                            <h3>Café Orgánico Familiar</h3>
+                            <p>El café que cultivamos para nuestra familia, ahora disponible para la tuya.</p>
+                            <div class="precio">$30.000</div>
+                            <button class="btn btn-primary agregar-carrito" data-producto="Café Orgánico Familiar" data-precio="30000">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de contacto mejorada -->
+        <section id="contacto" class="seccion-contacto">
+            <div class="container">
+                <h2 class="titulo-seccion">Contáctanos</h2>
+                <p class="subtitulo-seccion">¿Tienes preguntas? Nos encantaría escucharte</p>
+                <div class="contacto-grid">
+                    <div class="informacion-contacto">
+                        <div class="item-contacto">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Ubicación</h3>
+                                <p>Pitalito, Huila, Colombia</p>
+                                <p>Montañas cafeteras</p>
+                            </div>
+                        </div>
+                        <div class="item-contacto">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Teléfono</h3>
+                                <p>+57 300 123 4567</p>
+                                <p>+57 310 987 6543</p>
+                            </div>
+                        </div>
+                        <div class="item-contacto">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p>info@cafemaster.com</p>
+                                <p>ventas@cafemaster.com</p>
+                            </div>
+                        </div>
+                        <div class="item-contacto">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h3>Horarios</h3>
+                                <p>Lun - Vie: 8:00 AM - 6:00 PM</p>
+                                <p>Sáb: 9:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="formulario-contacto">
+                        <div class="form-grupo">
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-grupo">
+                            <input type="email" id="email" name="email" placeholder="Tu email" required>
+                        </div>
+                        <div class="form-grupo">
+                            <input type="tel" id="telefono" name="telefono" placeholder="Tu teléfono">
+                        </div>
+                        <div class="form-grupo">
+                            <textarea id="mensaje" name="mensaje" placeholder="Tu mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Café Master</h3>
+                    <p>Café artesanal de las montañas de Pitalito, Huila. Sabor, tradición y calidad en cada taza.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#familia">Nuestra Familia</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Productos</h3>
+                    <ul>
+                        <li><a href="#productos">Café Premium Arábica</a></li>
+                        <li><a href="#productos">Café Especial Bourbon</a></li>
+                        <li><a href="#productos">Café Gourmet Caturra</a></li>
+                        <li><a href="#productos">Café Clásico Typica</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Pitalito, Huila, Colombia</p>
+                    <p><i class="fas fa-phone"></i> +57 300 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> info@cafemaster.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Café Master. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 

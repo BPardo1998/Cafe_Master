@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras - Café Master</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-coffee"></i>
+                <span>Café Master</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Inicio</a></li>
+                <li><a href="../index.html#familia" class="nav-link">Nuestra Familia</a></li>
+                <li><a href="../index.html#productos" class="nav-link">Productos</a></li>
+                <li><a href="../index.html#galeria" class="nav-link">Galería</a></li>
+                <li><a href="../index.html#contacto" class="nav-link">Contacto</a></li>
+                <li><a href="index.html" class="nav-link carrito-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="carrito-contador-nav">0</span>
+                </a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="carrito-main">
+        <div class="container">
+            <div class="carrito-header">
+                <h1><i class="fas fa-shopping-cart"></i> Mi Carrito de Compras</h1>
+                <p>Revisa y gestiona tus productos seleccionados</p>
+            </div>
+
+            <div class="carrito-content">
+                <div class="carrito-productos">
+                    <div class="carrito-vacio" id="carrito-vacio">
+                        <i class="fas fa-shopping-bag"></i>
+                        <h3>Tu carrito está vacío</h3>
+                        <p>Agrega algunos productos deliciosos de nuestro catálogo</p>
+                        <a href="../index.html#productos" class="btn btn-primary">Ver Productos</a>
+                    </div>
+                    
+                    <div class="productos-lista" id="productos-lista" style="display: none;">
+                        <!-- Los productos se cargarán dinámicamente aquí -->
+                    </div>
+                </div>
+
+                <div class="carrito-resumen" id="carrito-resumen" style="display: none;">
+                    <h3>Resumen de Compra</h3>
+                    <div class="resumen-item">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">$0</span>
+                    </div>
+                    <div class="resumen-item">
+                        <span>Envío:</span>
+                        <span id="envio">$5.000</span>
+                    </div>
+                    <div class="resumen-item total">
+                        <span>Total:</span>
+                        <span id="total">$0</span>
+                    </div>
+                    <div class="carrito-acciones">
+                        <button class="btn btn-secondary" onclick="limpiarCarrito()">
+                            <i class="fas fa-trash"></i> Limpiar Carrito
+                        </button>
+                        <a href="../pasarela-pagos/index.html" class="btn btn-primary" id="btn-pagar">
+                            <i class="fas fa-credit-card"></i> Proceder al Pago
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Café Master</h3>
+                    <p>Café artesanal de las montañas de Pitalito, Huila. Sabor, tradición y calidad en cada taza.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="../index.html#familia">Nuestra Familia</a></li>
+                        <li><a href="../index.html#productos">Productos</a></li>
+                        <li><a href="../index.html#galeria">Galería</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Pitalito, Huila, Colombia</p>
+                    <p><i class="fas fa-phone"></i> +57 300 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> info@cafemaster.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Café Master. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 

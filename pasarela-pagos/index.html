@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasarela de Pagos - Café Master</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-coffee"></i>
+                <span>Café Master</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Inicio</a></li>
+                <li><a href="../index.html#familia" class="nav-link">Nuestra Familia</a></li>
+                <li><a href="../index.html#productos" class="nav-link">Productos</a></li>
+                <li><a href="../index.html#galeria" class="nav-link">Galería</a></li>
+                <li><a href="../index.html#contacto" class="nav-link">Contacto</a></li>
+                <li><a href="../carrito/index.html" class="nav-link carrito-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="carrito-contador-nav">0</span>
+                </a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pago-main">
+        <div class="container">
+            <div class="pago-header">
+                <h1><i class="fas fa-credit-card"></i> Finalizar Compra</h1>
+                <p>Selecciona tu método de pago preferido</p>
+            </div>
+
+            <div class="pago-content">
+                <div class="pago-resumen">
+                    <h3>Resumen de tu Pedido</h3>
+                    <div class="productos-resumen" id="productos-resumen">
+                        <!-- Los productos se cargarán dinámicamente aquí -->
+                    </div>
+                    <div class="resumen-total">
+                        <div class="resumen-item">
+                            <span>Subtotal:</span>
+                            <span id="subtotal-resumen">$0</span>
+                        </div>
+                        <div class="resumen-item">
+                            <span>Envío:</span>
+                            <span id="envio-resumen">$5.000</span>
+                        </div>
+                        <div class="resumen-item total">
+                            <span>Total a Pagar:</span>
+                            <span id="total-resumen">$0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pago-formulario">
+                    <div class="metodos-pago">
+                        <h3>Método de Pago</h3>
+                        <div class="metodos-grid">
+                            <div class="metodo-pago" data-metodo="nequi">
+                                <div class="metodo-icono">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <div class="metodo-info">
+                                    <h4>Nequi</h4>
+                                    <p>Pago rápido y seguro</p>
+                                </div>
+                                <div class="metodo-radio">
+                                    <input type="radio" name="metodo-pago" value="nequi" id="nequi">
+                                    <label for="nequi"></label>
+                                </div>
+                            </div>
+
+                            <div class="metodo-pago" data-metodo="tarjeta">
+                                <div class="metodo-icono">
+                                    <i class="fas fa-credit-card"></i>
+                                </div>
+                                <div class="metodo-info">
+                                    <h4>Tarjeta de Crédito/Débito</h4>
+                                    <p>Visa, Mastercard, American Express</p>
+                                </div>
+                                <div class="metodo-radio">
+                                    <input type="radio" name="metodo-pago" value="tarjeta" id="tarjeta">
+                                    <label for="tarjeta"></label>
+                                </div>
+                            </div>
+
+                            <div class="metodo-pago" data-metodo="transferencia">
+                                <div class="metodo-icono">
+                                    <i class="fas fa-university"></i>
+                                </div>
+                                <div class="metodo-info">
+                                    <h4>Transferencia Bancaria</h4>
+                                    <p>Transferencia directa a nuestra cuenta</p>
+                                </div>
+                                <div class="metodo-radio">
+                                    <input type="radio" name="metodo-pago" value="transferencia" id="transferencia">
+                                    <label for="transferencia"></label>
+                                </div>
+                            </div>
+
+                            <div class="metodo-pago" data-metodo="efectivo">
+                                <div class="metodo-icono">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                </div>
+                                <div class="metodo-info">
+                                    <h4>Contra Entrega</h4>
+                                    <p>Paga cuando recibas tu pedido</p>
+                                </div>
+                                <div class="metodo-radio">
+                                    <input type="radio" name="metodo-pago" value="efectivo" id="efectivo">
+                                    <label for="efectivo"></label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulario Nequi -->
+                    <div class="formulario-metodo" id="formulario-nequi" style="display: none;">
+                        <h3>Pago con Nequi</h3>
+                        <form class="form-pago">
+                            <div class="form-grupo">
+                                <label for="nequi-celular">Número de Celular</label>
+                                <input type="tel" id="nequi-celular" placeholder="300 123 4567" required>
+                            </div>
+                            <div class="form-grupo">
+                                <label for="nequi-codigo">Código de Verificación</label>
+                                <input type="text" id="nequi-codigo" placeholder="Ingresa el código enviado" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-mobile-alt"></i> Pagar con Nequi
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Formulario Tarjeta -->
+                    <div class="formulario-metodo" id="formulario-tarjeta" style="display: none;">
+                        <h3>Pago con Tarjeta</h3>
+                        <form class="form-pago">
+                            <div class="form-grupo">
+                                <label for="tarjeta-numero">Número de Tarjeta</label>
+                                <input type="text" id="tarjeta-numero" placeholder="1234 5678 9012 3456" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-grupo">
+                                    <label for="tarjeta-fecha">Fecha de Vencimiento</label>
+                                    <input type="text" id="tarjeta-fecha" placeholder="MM/AA" required>
+                                </div>
+                                <div class="form-grupo">
+                                    <label for="tarjeta-cvv">CVV</label>
+                                    <input type="text" id="tarjeta-cvv" placeholder="123" required>
+                                </div>
+                            </div>
+                            <div class="form-grupo">
+                                <label for="tarjeta-nombre">Nombre en la Tarjeta</label>
+                                <input type="text" id="tarjeta-nombre" placeholder="Juan Pérez" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-credit-card"></i> Pagar con Tarjeta
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Formulario Transferencia -->
+                    <div class="formulario-metodo" id="formulario-transferencia" style="display: none;">
+                        <h3>Transferencia Bancaria</h3>
+                        <div class="info-transferencia">
+                            <div class="banco-info">
+                                <h4>Datos Bancarios</h4>
+                                <p><strong>Banco:</strong> Banco de Bogotá</p>
+                                <p><strong>Tipo de Cuenta:</strong> Corriente</p>
+                                <p><strong>Número de Cuenta:</strong> 123-456789-01</p>
+                                <p><strong>Titular:</strong> Café Master S.A.S</p>
+                                <p><strong>NIT:</strong> 900.123.456-7</p>
+                            </div>
+                            <div class="pasos-transferencia">
+                                <h4>Pasos para realizar la transferencia:</h4>
+                                <ol>
+                                    <li>Realiza la transferencia por el monto total</li>
+                                    <li>Guarda el comprobante de pago</li>
+                                    <li>Envíanos el comprobante por WhatsApp</li>
+                                    <li>Procesaremos tu pedido inmediatamente</li>
+                                </ol>
+                            </div>
+                        </div>
+                        <button type="button" class="btn btn-secondary" onclick="confirmarTransferencia()">
+                            <i class="fas fa-check"></i> Confirmar Transferencia
+                        </button>
+                    </div>
+
+                    <!-- Formulario Contra Entrega -->
+                    <div class="formulario-metodo" id="formulario-efectivo" style="display: none;">
+                        <h3>Pago Contra Entrega</h3>
+                        <div class="info-efectivo">
+                            <p><i class="fas fa-info-circle"></i> Pagarás en efectivo cuando recibas tu pedido en la puerta de tu casa.</p>
+                            <p><i class="fas fa-clock"></i> El tiempo de entrega es de 2-3 días hábiles.</p>
+                            <p><i class="fas fa-money-bill-wave"></i> Ten el dinero exacto listo para facilitar la entrega.</p>
+                        </div>
+                        <button type="button" class="btn btn-primary" onclick="confirmarContraEntrega()">
+                            <i class="fas fa-check"></i> Confirmar Pedido
+                        </button>
+                    </div>
+
+                    <!-- Información de Envío -->
+                    <div class="info-envio">
+                        <h3>Información de Envío</h3>
+                        <form class="form-envio">
+                            <div class="form-row">
+                                <div class="form-grupo">
+                                    <label for="nombre">Nombre Completo</label>
+                                    <input type="text" id="nombre" placeholder="Juan Pérez" required>
+                                </div>
+                                <div class="form-grupo">
+                                    <label for="telefono">Teléfono</label>
+                                    <input type="tel" id="telefono" placeholder="300 123 4567" required>
+                                </div>
+                            </div>
+                            <div class="form-grupo">
+                                <label for="direccion">Dirección de Envío</label>
+                                <textarea id="direccion" placeholder="Calle 123 #45-67, Barrio Centro, Pitalito, Huila" rows="3" required></textarea>
+                            </div>
+                            <div class="form-grupo">
+                                <label for="instrucciones">Instrucciones Adicionales (Opcional)</label>
+                                <textarea id="instrucciones" placeholder="Código de acceso, punto de referencia, etc." rows="2"></textarea>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Café Master</h3>
+                    <p>Café artesanal de las montañas de Pitalito, Huila. Sabor, tradición y calidad en cada taza.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="../index.html#familia">Nuestra Familia</a></li>
+                        <li><a href="../index.html#productos">Productos</a></li>
+                        <li><a href="../index.html#galeria">Galería</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Pitalito, Huila, Colombia</p>
+                    <p><i class="fas fa-phone"></i> +57 300 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> info@cafemaster.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Café Master. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
